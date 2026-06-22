@@ -1,6 +1,6 @@
-# Antichat — Premium Real-Time Messaging Application
+# Antiname — Premium Real-Time Messaging Application
 
-Antichat is a high-performance, glassmorphic, real-time messaging application. Built using a modern JavaScript stack, it features seamless message exchange, instant status updates, rich file uploads, typing feedback, and browser-native push alerts.
+Antiname is a high-performance, glassmorphic, real-time messaging application. Built using a modern JavaScript stack, it features seamless message exchange, instant status updates, rich file uploads, typing feedback, and browser-native push alerts.
 
 > Status: 🟢 **Ongoing Development (Underway)**
 > 
