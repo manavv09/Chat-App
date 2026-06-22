@@ -92,7 +92,7 @@ export default function Login({ onLogin }) {
           WebkitBackgroundClip: 'text',
           WebkitTextFillColor: 'transparent'
         }}>
-          Welcome to Antichat
+          Welcome to Antiname
         </h1>
         <p style={{
           color: 'var(--text-secondary)',
