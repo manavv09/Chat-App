@@ -1,0 +1,28 @@
+{
+  "users": {
+    "alex_dev": {
+      "username": "alex_dev",
+      "avatar": "avatar_purple",
+      "online": true,
+      "lastSeen": "2026-06-22T05:38:53.529Z"
+    },
+    "bob_dev": {
+      "username": "bob_dev",
+      "avatar": "avatar_cyan",
+      "online": true,
+      "lastSeen": "2026-06-22T05:32:23.678Z"
+    }
+  },
+  "rooms": {
+    "direct_alex_dev_bob_dev": {
+      "id": "direct_alex_dev_bob_dev",
+      "name": "",
+      "type": "direct",
+      "members": [
+        "bob_dev",
+        "alex_dev"
+      ]
+    }
+  },
+  "messages": []
+}
